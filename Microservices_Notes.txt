@@ -1,0 +1,16 @@
+Problems In Monolithic architecture:
+------------------------------------
+
+1)Single code base: It is a big problem because entire project code is in one place so there will dependency between the modules. so if we want to modify anything in one module we need to makesure that there is no effect in another modules. So it is time consuming for developers if they want to modify anything in the modules.
+
+2)If there is a bug in one module, entire project gets crashed or stopped working. But what we want if there is any bug in one module rest all modules should be worked as usual.
+
+3)Delay in deployment process: In a module, if we do any small update or change in any module, the entire application should be packaged and deployed. But what we want if we do any small update or change in any module that module should be packaged and deployed rest all should work as usual.
+
+4)Unable to scale specific modules: If we want to scale a specific module as per the requirement entire project/application should be scaled that means wasting cpu and memory.
+
+5)Burden for teams: lets say different teams working on the different modules in the project, so if one team wants to modify some code in their module, they need to coordinate with other teams also whether this modification will effect their code in their modules or not. so it is time consuming for the team to wait for the response from other teams in order to modify the code.
+
+6)Single Stack: whatever the techstack we select for the project, so the entire project must be developed with that tech stack only. If some features in the project are easy to develop with other technology it is not possible to implement with other technology.
+
+*Using microservices, the modules or the applications developed, deployed and scaled independently so that all the above problems in monolithic gets resolved.
